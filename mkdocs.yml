@@ -1,0 +1,111 @@
+# site_name: My Docs
+
+site_name: Complete Java Full Stack Academy
+site_author: Abhinek Kumar Agarwal
+site_description: Complete Java Full Stack Development from Beginner to Advanced.
+site_url: https://abhinekkumar.github.io/complete_java_full_stack/
+
+repo_name: ABHINEKKUMAR/complete_java_full_stack
+repo_url: https://github.com/ABHINEKKUMAR/complete_java_full_stack
+
+theme:
+  name: material
+
+  icon:
+    logo: fontawesome/brands/java
+    repo: fontawesome/brands/github
+
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Learning Roadmap: learning-roadmap.md
+
+  - Java:
+      - Java Fundamentals: 01-java-fundamentals/index.md
+      - Object Oriented Programming: 02-object-oriented-programming/index.md
+      - Core Java: 03-core-java/index.md
+      - Collections Framework: 04-collections-framework/index.md
+      - Modern Java: 05-modern-java/index.md
+      - Multithreading: 06-multithreading/index.md
+      - JVM Internals: 07-jvm-internals/index.md
+      - Data Structures and Algorithms: 08-data-structures-algorithms/index.md
+
+  - Database:
+      - SQL and Databases: 09-sql-databases/index.md
+      - JDBC: 10-jdbc/index.md
+
+  - Build Tools:
+      - Maven and Gradle: 11-maven-gradle/index.md
+
+  - Backend:
+      - Web Fundamentals: 12-web-fundamentals/index.md
+      - Enterprise Java: 13-enterprise-java/index.md
+      - Spring Framework: 14-spring-framework/index.md
+      - Spring Boot: 15-spring-boot/index.md
+      - Hibernate and JPA: 16-hibernate-jpa/index.md
+      - Spring Security: 17-spring-security/index.md
+
+  - Frontend:
+      - React and TypeScript: 18-react-typescript/index.md
+      - Full Stack Integration: 19-full-stack-integration/index.md
+
+  - Advanced:
+      - Microservices: 20-microservices/index.md
+      - Messaging and Caching: 21-messaging-caching/index.md
+      - Testing: 22-testing/index.md
+      - DevOps and Cloud: 23-devops-cloud/index.md
+      - System Design: 24-system-design/index.md
+
+  - Projects: 25-projects/index.md
+  - Interview Preparation: 26-interview-preparation/index.md
+
+copyright: Copyright &copy; 2026 Abhinek Kumar Agarwal
