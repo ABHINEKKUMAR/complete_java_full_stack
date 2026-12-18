@@ -22,3 +22,32 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Python and MkDocs
+.venv/
+__pycache__/
+*.pyc
+site/
+
+# Java and Spring Boot
+target/
+build/
+.gradle/
+*.class
+*.log
+
+# React and Node.js
+node_modules/
+dist/
+coverage/
+.next/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and macOS
+.idea/
+*.iml
+.DS_Store
